@@ -1,0 +1,175 @@
+.section__two{
+  width: 100%;
+  min-height: 55vh;
+  display: flex;
+  flex-direction: row;
+  padding: 4rem 0;
+}
+
+.left__pyramid{
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.img__pyramid{
+  height: 27rem; 
+  margin-right: 3rem;
+  max-width: 100%;
+}
+
+.our__story{
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 4rem 2rem 6rem;
+  justify-content: center;
+}
+
+h2{
+  width: 100%;
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+
+.story__text{
+  width: 100%;
+  max-width: 90%;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: rgb(158, 156, 156);
+}
+
+.button__story{
+  display: inline-block;
+  width: 12rem;
+  min-width: 12rem;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  text-align: center;
+
+  border: 2px solid var(--aqua-color);
+  color: var(--aqua-color);
+  border-radius: 4px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  padding: 0.5rem 0.5rem; 
+  transition: all 0.3s;
+}
+
+.button__story:hover{
+  background-color: var(--aqua-color);
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .our__story{
+    padding: 2rem 3rem 2rem 4rem;
+  }
+  
+  .img__pyramid{
+    height: 22rem;
+    margin-right: 2rem;
+  }
+  
+  .story__text{
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section__two{
+    flex-direction: column;
+    padding: 3rem 2rem;
+  }
+  
+  .left__pyramid{
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 3rem;
+  }
+  
+  .img__pyramid{
+    height: 20rem;
+    margin-right: 0;
+  }
+  
+  .our__story{
+    width: 100%;
+    padding: 0;
+    gap: 2rem;
+  }
+  
+  h2{
+    font-size: 2.2rem;
+    text-align: center;
+  }
+  
+  .story__text{
+    max-width: 100%;
+    font-size: 1.4rem;
+    text-align: left;
+  }
+  
+  .button__story{
+    align-self: center;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .section__two{
+    padding: 2rem 1.5rem;
+  }
+  
+  .img__pyramid{
+    height: 16rem;
+  }
+  
+  .our__story{
+    gap: 1.5rem;
+  }
+  
+  h2{
+    font-size: 2rem;
+  }
+  
+  .story__text{
+    font-size: 1.3rem;
+    line-height: 1.7;
+  }
+  
+  .button__story{
+    min-width: 11rem;
+    font-size: 1.4rem;
+    padding: 0.9rem 1.8rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .section__two{
+    padding: 2rem 1rem;
+  }
+  
+  .img__pyramid{
+    height: 14rem;
+  }
+  
+  h2{
+    font-size: 1.8rem;
+  }
+  
+  .story__text{
+    font-size: 1.2rem;
+  }
+  
+  .button__story{
+    min-width: 10rem;
+    font-size: 1.3rem;
+    padding: 0.8rem 1.5rem;
+  }
+}

@@ -1,0 +1,67 @@
+.section__three { 
+  width: 100%;
+  height: 60rem;
+  background:
+  var(--purple-gradient),
+  url("../images/city.jpg") center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.play__img{
+  height: 15rem;
+}
+
+.match__story{
+  font-family: "Manrope", sans-serif;
+  color: white;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+@media (max-width: 768px) {
+  .section__three {
+    height: 50rem;
+  }
+  
+  .play__img{
+    height: 12rem;
+  }
+  
+  .match__story{
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .section__three {
+    height: 40rem;
+  }
+  
+  .play__img{
+    height: 10rem;
+  }
+  
+  .match__story{
+    font-size: 1.6rem;
+    text-align: center;
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .section__three {
+    height: 35rem;
+  }
+  
+  .play__img{
+    height: 8rem;
+  }
+  
+  .match__story{
+    font-size: 1.4rem;
+  }
+}

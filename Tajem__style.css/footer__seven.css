@@ -1,0 +1,263 @@
+.footer__seven{
+  width: 100%;
+  min-height: 70vh;
+  padding: 5rem 4rem;
+  background-color: var(--white-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8rem;
+  margin-bottom: 0;
+}
+
+.footer__form{
+  flex: 1;
+  max-width: 50rem;
+}
+
+.give{
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.good{
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__form-name{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.footer__form-name input,
+.footer__form-name textarea {
+  width: 100%;
+  border: 1px solid #e6e6e6;
+  padding: 1.5rem 2rem;
+  font-size: 1.4rem;
+  font-family: "Manrope", sans-serif;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.footer__form-name input:focus,
+.footer__form-name textarea:focus {
+  border-color: var(--aqua-color);
+}
+
+.footer__form-name textarea {
+  min-height: 12rem;
+  resize: vertical;
+}
+
+::placeholder{
+  color: #c8c8c8;
+}
+
+.footer__button{
+  display: inline-block;
+  border: 2px solid var(--aqua-color);
+  background-color: transparent;
+  color: var(--aqua-color);
+  border-radius: 4px;
+  padding: 1.2rem 3rem;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.5rem;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-weight: 800;
+  transition: all 0.3s;
+  text-transform: uppercase;
+}
+
+.footer__button:hover{
+  background-color: var(--aqua-color);
+  color: white;
+}
+
+.footer__brand {
+  flex: 1;
+  max-width: 45rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem 4rem;
+  align-content: start;
+  align-items: center;
+}
+
+.happy{
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 3rem 0;
+  padding: 0;
+  text-align: left;
+  grid-column: 1 / -1;
+}
+
+.footer__brand img{
+  width: 100%;
+  max-width: 14rem;
+  height: 6rem;
+  object-fit: contain;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+  justify-self: center;
+  align-self: center;
+}
+
+.footer__brand img:hover{
+  opacity: 1;
+}
+
+@media (max-width: 1200px) {
+  .footer__seven{
+    gap: 5rem;
+    padding: 4rem 3rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer__seven{
+    gap: 4rem;
+    padding: 4rem 2.5rem;
+  }
+  
+  .footer__brand{
+    gap: 2.5rem 3.5rem;
+  }
+  
+  .footer__brand img{
+    max-width: 13rem;
+    height: 5.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer__seven{
+    flex-direction: column;
+    gap: 4rem;
+    padding: 4rem 2rem;
+    align-items: center;
+  }
+  
+  .footer__form{
+    width: 100%;
+    max-width: 60rem;
+  }
+  
+  .good{
+    font-size: 2rem;
+    text-align: center;
+  }
+  
+  .footer__button{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+  }
+  
+  .footer__brand {
+    width: 100%;
+    max-width: 60rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem 3rem;
+  }
+  
+  .happy{
+    font-size: 2rem;
+    text-align: center;
+  }
+  
+  .footer__brand img{
+    max-width: 12rem;
+    height: 5rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer__seven{
+    padding: 3rem 1.5rem;
+    gap: 3rem;
+  }
+  
+  .good{
+    font-size: 1.8rem;
+  }
+  
+  .footer__form-name{
+    gap: 1.5rem;
+  }
+  
+  .footer__form-name input,
+  .footer__form-name textarea {
+    padding: 1.3rem 1.5rem;
+    font-size: 1.3rem;
+  }
+  
+  .footer__form-name textarea {
+    min-height: 10rem;
+  }
+  
+  .footer__button{
+    font-size: 1.4rem;
+    padding: 1.1rem 2.5rem;
+  }
+  
+  .happy{
+    font-size: 1.8rem;
+  }
+  
+  .footer__brand{
+    gap: 2rem 2.5rem;
+  }
+  
+  .footer__brand img{
+    max-width: 10rem;
+    height: 4.5rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .footer__seven{
+    padding: 2.5rem 1rem;
+  }
+  
+  .good{
+    font-size: 1.7rem;
+  }
+  
+  .footer__form-name input,
+  .footer__form-name textarea {
+    padding: 1.2rem 1.3rem;
+    font-size: 1.2rem;
+  }
+  
+  .footer__form-name textarea {
+    min-height: 9rem;
+  }
+  
+  .footer__button{
+    font-size: 1.3rem;
+    padding: 1rem 2rem;
+  }
+  
+  .happy{
+    font-size: 1.7rem;
+  }
+  
+  .footer__brand{
+    gap: 1.8rem 2rem;
+  }
+  
+  .footer__brand img{
+    max-width: 9rem;
+    height: 4rem;
+  }
+}

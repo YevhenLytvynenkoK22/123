@@ -1,0 +1,125 @@
+.section__five{
+  width: 100%;
+}
+
+.photo{
+  width: 100%;
+  height: 40.5rem;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.photo__item{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.photo__img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gradient {
+  position: absolute;
+  inset: 0;
+  background: var(--purple-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.button {
+  background: transparent;
+  font-family: "Manrope", sans-serif;
+  border: 2px solid var(--white-color);
+  border-radius: 3px;
+  color: var(--white-color);
+  font-size: 1.7rem;
+  padding: 1rem 2rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.button:hover {
+  opacity: 0.7;
+  color: var(--white-color);
+}
+
+.photo__item:hover .gradient {
+  opacity: 1;
+}
+
+.bottom__photo{
+  width: 100%;
+  height: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .photo{
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .photo{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+  
+  .button {
+    font-size: 1.4rem;
+    padding: 0.8rem 1.5rem;
+  }
+  
+  .bottom__photo{
+    height: 8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo{
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+  }
+  
+  .button {
+    font-size: 1.2rem;
+    padding: 0.7rem 1.2rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .photo{
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+  }
+  
+  .photo__item{
+    min-height: 15rem;
+  }
+  
+  .button {
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+  }
+  
+  .bottom__photo{
+    height: 7rem;
+  }
+}

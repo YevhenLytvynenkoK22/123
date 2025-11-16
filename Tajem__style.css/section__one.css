@@ -1,0 +1,200 @@
+.section__one {
+  height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: 10rem;
+  background:var(--purple-gradient),
+   rgba(19, 5, 144, 0.498) 
+   url("../images/forest.jpg")
+  center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container__block{
+  width: 100%;
+  max-width: 97rem;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.Agency__title {
+  margin: 0 0 3rem;
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 800;
+  font-size: 3.5rem;
+  padding-top: 10rem;
+  color: var(--white-color);
+  text-align: center;
+  line-height: 1.2;
+}
+
+hr {
+  width: 8rem;
+  height: 3px;
+  background-color: var(--aqua-color);
+  border: none;
+  margin: 2rem auto;
+}
+
+.lorem__text {
+  font-family: "Manrope", sans-serif;
+  color: var(--white-color);
+  line-height: 1.8;
+  font-weight: 500;
+  font-size: 1.6rem;
+  max-width: 100%;
+  margin: 0 auto 6rem;
+  opacity: 0.7;
+}
+
+.btn{
+  height: auto;
+  width: auto;
+  min-width: 12rem;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  margin: 0 auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid var(--white-color);
+  color: var(--white-color);
+  border-radius: 4px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  padding: 1.5rem 2.5rem; 
+  transition: background 1s linear;
+}
+
+.btn:hover {
+  color: var(--aqua-color);
+  border: 2px solid var(--aqua-color);
+}
+
+.dots {
+  width: 100%;
+  height: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 10rem;
+}
+
+.four__dots {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 3px solid var(--white-color);
+  border-radius: 50%;
+  cursor: pointer;
+  cursor: url(./images/cursor/cursor10.png), pointer;
+  transition: 1s linear;
+}
+
+.four__dots:hover {
+  border-color: var(--aqua-color);
+  background-color: var(--aqua-color);
+}
+
+@media (max-width: 768px) {
+  .section__one {
+    padding-top: 8rem;
+    height: 100vh;
+  }
+  
+  .container__block{
+    padding: 0 3rem;
+  }
+  
+  .Agency__title {
+    font-size: 2.8rem;
+    padding-top: 5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .lorem__text {
+    font-size: 1.5rem;
+    line-height: 1.7;
+    margin-bottom: 4rem;
+    max-width: 100%;
+  }
+  
+  .btn{
+    padding: 1.3rem 2rem;
+    font-size: 1.4rem;
+  }
+  
+  .dots {
+    margin-top: 6rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .section__one {
+    padding-top: 6rem;
+  }
+  
+  .container__block{
+    padding: 0 2rem;
+  }
+  
+  .Agency__title {
+    font-size: 2.2rem;
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .lorem__text {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+  }
+  
+  .btn{
+    padding: 1.2rem 1.8rem;
+    font-size: 1.3rem;
+    min-width: 10rem;
+  }
+  
+  .dots {
+    margin-top: 4rem;
+  }
+  
+  .four__dots {
+    width: 1.3rem;
+    height: 1.3rem;
+    border: 2px solid var(--white-color);
+  }
+}
+
+@media (max-width: 375px) {
+  .container__block{
+    padding: 0 1.5rem;
+  }
+  
+  .Agency__title {
+    font-size: 2rem;
+    padding-top: 2rem;
+  }
+  
+  .lorem__text {
+    font-size: 1.3rem;
+  }
+  
+  .btn{
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+  }
+  
+  hr {
+    width: 6rem;
+  }
+  
+  .four__dots {
+    width: 1.2rem;
+    height: 1.2rem;
+  }

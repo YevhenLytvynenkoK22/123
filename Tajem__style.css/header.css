@@ -1,0 +1,210 @@
+.container{
+  width: 100%;
+  max-width: 100rem; 
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.desktop-header {
+  width: 100%;
+  height: 10rem;
+  padding: 3.5rem 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header__inner{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: "Manrope", sans-serif;
+  font-weight: 300;
+  font-size: 5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: aqua;
+  text-decoration: none;
+}
+
+.logo img{
+  height: 5rem;
+  width: auto;
+}
+
+.header__nav {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.header__link {
+  padding-top: 1.3rem;
+  color: white;
+  cursor: url(./images/cursor/cursor13.png), pointer;
+  text-decoration: none;
+  font-family: "Manrope", sans-serif;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  opacity: .8;
+  transition: opacity 1s linear;
+  white-space: nowrap;
+}
+
+.header__link:hover {
+  color: aqua;
+  border-color: aqua;
+  opacity: 1;
+}
+
+.mobile__nav{
+  display: none;
+  position: fixed;
+  right: 2rem;
+  top: 2rem;
+  z-index: 150;
+}
+
+.mobile__nav > img{
+  width: 4rem;
+  height: 4rem;
+  cursor: pointer;
+  position: relative;
+  z-index: 151;
+}
+
+.mobile__nav > div{
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 250px;
+  height: 100vh;
+  background: rgba(24, 4, 69, 0.98);
+  padding: 8rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: 300ms;
+  box-shadow: -5px 0 30px rgba(0, 0, 0, 0.5);
+  transform: translateX(100%);
+}
+
+.mobile__nav:hover > div{
+  opacity: 1;
+  pointer-events: all;
+  transform: translateX(0);
+}
+
+.header__mobile{
+  color: white;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header__mobile:hover{
+  color: aqua;
+}
+
+@media (max-width: 900px) {
+  .header__nav {
+    gap: 1.5rem;
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container{
+    padding: 0 1.5rem;
+  }
+  
+  .logo {
+    font-size: 3.5rem;
+  }
+  
+  .logo img{
+    height: 4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .header__nav {
+    display: none;
+  }
+
+  .mobile__nav {
+    display: block;
+  }
+}
+
+@media (max-width: 500px) {
+  .desktop-header {
+    padding: 2rem 0;
+  }
+  
+  .logo {
+    font-size: 3rem;
+  }
+  
+  .logo img{
+    height: 3.5rem;
+  }
+  
+  .mobile__nav{
+    right: 1.5rem;
+    top: 1.5rem;
+  }
+  
+  .mobile__nav > img{
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  
+  .mobile__nav > div{
+    width: 220px;
+    padding: 7rem 1.5rem 1.5rem;
+  }
+  
+  .header__mobile{
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .logo {
+    font-size: 2.5rem;
+  }
+  
+  .logo img{
+    height: 3rem;
+  }
+  
+  .mobile__nav > img{
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .mobile__nav > div{
+    width: 200px;
+  }
+  
+  .header__mobile{
+    font-size: 1.5rem;
+  }
+}
